@@ -1,0 +1,33 @@
+# Core AI and Language Models
+openai>=1.0.0
+langchain-openai>=0.3.0
+langchain-core>=0.3.0
+
+# Browser Automation
+browser-use>=0.1.40
+playwright>=1.52.0
+
+# Audio Processing
+sounddevice>=0.5.0
+scipy>=1.15.0
+numpy>=2.2.0
+
+# Date and Time Processing
+dateparser>=1.0.0
+python-dateutil>=2.9.0
+
+# Configuration and Environment
+python-dotenv>=1.1.0
+
+# HTTP and Networking
+aiohttp>=3.11.0
+httpx>=0.28.0
+requests>=2.32.0
+
+# Data Processing
+pandas>=2.0.0
+beautifulsoup4>=4.13.0
+
+# Utilities
+tqdm>=4.67.0
+tenacity>=9.1.0
